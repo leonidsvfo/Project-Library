@@ -24,8 +24,8 @@ console.log(myLibrary)
 myLibrary.forEach(item => {
     let tr = document.createElement("tr")
     let bookName = document.createElement("th")
-    let bookAuthor = document.createElement("th")
-    let bookYear = document.createElement("th")
+    let bookAuthor = document.createElement("td")
+    let bookYear = document.createElement("td")
     bookName.textContent = item.name
     bookAuthor.textContent = item.author
     bookYear.textContent = item.year
