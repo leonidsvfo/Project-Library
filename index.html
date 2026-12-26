@@ -20,8 +20,23 @@
                 </tr>
             </thead>
             <tbody>
-            
             </tbody>
+            <button id="btn">Add Book</button>
+            <div id="myModal">
+                <span class="close">&times;</span>
+                <form action="post">
+                    <fieldset>
+                        <h3>Add a new book!</h3>
+                        <label for="title">Title</label>
+                        <input name="title" type="text" maxlength="40" required>
+                        <label for="author">Author</label>
+                        <input name="author" type="text" maxlength="30" required>
+                        <label for="year">Year</label>
+                        <input name="year" type="number" max="2026" required>
+                        <button id="submit">Submit</button>
+                    </fieldset>
+                </form>
+            </div>
         </table>
     </body>
 </html>

@@ -4,7 +4,7 @@ body {
 
 table {
     margin: auto;
-    border: 3px solid black;
+    border: 3px solid rgb(77, 44, 0);
     border-radius: 10px
 }
 
@@ -26,4 +26,47 @@ tbody > tr > td:nth-child(2) {
 tbody > tr > td:nth-child(3) {
     background-color: rgb(255, 239, 218);
     padding: 10px;
+}
+
+fieldset {
+    text-align: center;
+    border: 2px solid rgb(77, 44, 0);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: bisque;
+    justify-self: center;
+    gap: 9px;
+    align-items: center;
+    color: rgb(77, 44, 0);
+}
+
+input {
+    border-radius: 10px;
+    border-color: rgb(77, 44, 0);
+    font-size: 18px;
+    font-family: inherit;
+}
+
+#btn {
+    border-radius: 10px;
+    border-color: rgb(77, 44, 0);
+    font-size: 18px;
+    font-family: inherit;
+    background-color: bisque;
+    padding: 5px 15px 5px 15px;
+}
+
+#submit {
+    border-radius: 10px;
+    border-color: rgb(77, 44, 0);
+    font: inherit;
+    background-color: bisque;
+    margin-top: 9px;
+    padding: 10px 10px 10px 10px;
+    width: min-content;
+}
+
+#submit:hover {
+    background-color: antiquewhite;
 }
