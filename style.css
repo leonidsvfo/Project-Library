@@ -1,11 +1,20 @@
 body {
     font-family: "Roboto", sans-serif;
+    background-color: rgb(255, 255, 255);
+    min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 
 table {
-    margin: auto;
+    width: min-content;
     border: 3px solid rgb(77, 44, 0);
-    border-radius: 10px
+    border-radius: 10px;
+    text-align: center;
 }
 
 caption {
@@ -15,12 +24,12 @@ caption {
 
 tbody > tr > td:first-child {
     background-color: rgb(255, 188, 101);
-    padding: 10px;
+    padding: 20px;
 }
 
 tbody > tr > td:nth-child(2) {
     background-color: rgb(255, 227, 190);
-    padding: 10px;
+    padding: 20px;
 }
 
 tbody > tr > td:nth-child(3) {
@@ -28,17 +37,51 @@ tbody > tr > td:nth-child(3) {
     padding: 10px;
 }
 
-fieldset {
+
+.modal {
+    display: none;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4);
+}
+
+.close {
+    color: #aaa;
+    position: absolute;
+    left: 85%;
+    z-index: 2;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.modal-content {
+    position: absolute;
     text-align: center;
+    padding: 50px;
     border: 2px solid rgb(77, 44, 0);
-    border-radius: 10px;
+    border-radius: 15px;
+    background-color: rgb(234, 194, 129);
+    width: min-content;
     display: flex;
     flex-direction: column;
-    background-color: bisque;
-    justify-self: center;
     gap: 9px;
     align-items: center;
     color: rgb(77, 44, 0);
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 input {
@@ -48,7 +91,7 @@ input {
     font-family: inherit;
 }
 
-#btn {
+#myBtn {
     border-radius: 10px;
     border-color: rgb(77, 44, 0);
     font-size: 18px;
@@ -69,4 +112,8 @@ input {
 
 #submit:hover {
     background-color: antiquewhite;
+}
+
+#submit:active {
+    box-shadow: 2px 2px 5px #fc894d;;
 }

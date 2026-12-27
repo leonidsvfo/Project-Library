@@ -10,6 +10,7 @@
         <script src="./code.js" async defer></script>
     </head>
     <body>
+        
         <table>
             <caption>My library</caption>
             <thead>
@@ -21,22 +22,24 @@
             </thead>
             <tbody>
             </tbody>
-            <button id="btn">Add Book</button>
-            <div id="myModal">
-                <span class="close">&times;</span>
-                <form action="post">
-                    <fieldset>
+            
+            <div id="myModal" class="modal">
+                <div class="modal-content">
+                    <form id="myForm" method="post">
+                        <span class="close">&times;</span>
                         <h3>Add a new book!</h3>
                         <label for="title">Title</label>
-                        <input name="title" type="text" maxlength="40" required>
+                        <input id="title" name="title" type="text" maxlength="40" required>
                         <label for="author">Author</label>
-                        <input name="author" type="text" maxlength="30" required>
+                        <input name="author" id="author" type="text" maxlength="30" required>
                         <label for="year">Year</label>
-                        <input name="year" type="number" max="2026" required>
-                        <button id="submit">Submit</button>
-                    </fieldset>
-                </form>
+                        <input name="year" id="year" type="number" max="2026" required>
+                        <input type="submit" name="submit" id="submit"></button>
+                    </form>
+                </div>
+                
             </div>
         </table>
+        <button id="myBtn">Add Book</button>
     </body>
 </html>
