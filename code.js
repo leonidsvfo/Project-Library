@@ -1,44 +1,54 @@
 const myLibrary = [];
 
 function showInLiberary (book) {
+    const index = myLibrary.indexOf(book)
     let tr = document.createElement("tr")
     let bookName = document.createElement("td")
     let bookAuthor = document.createElement("td")
     let bookYear = document.createElement("td")
+    let bookPages = document.createElement("td")
     let removeBtn = document.createElement("button")
+    let readBtn = document.createElement("button")
     removeBtn.textContent = "X"
+    readBtn.textContent = "read"
     removeBtn.addEventListener("click", function(){
         tr.remove();
-        const index = myLibrary.indexOf(book)
         myLibrary.splice(index, 1)
         })
     bookName.textContent = book.name
     bookAuthor.textContent = book.author
     bookYear.textContent = book.year
+    bookPages.textContent = book.pages
     document.querySelector("tbody").appendChild(tr)
     tr.appendChild(bookName)
     tr.appendChild(bookAuthor)
     tr.appendChild(bookYear)
+    tr.appendChild(bookPages)
     tr.appendChild(removeBtn)
+    tr.appendChild(readBtn)
 }
 
-function Book(name, author, year) {
+function Book(name, author, year, pages) {
     this.name = name
     this.author = author
     this.year = year
+    this.pages = pages
     this.id = self.crypto.randomUUID()
 }
 
-function addBookToLibrary(name, author, year) {
-    let book = new Book(name, author, year)
+Book.prototype.read = "not readed"
+
+
+function addBookToLibrary(name, author, year, pages) {
+    let book = new Book(name, author, year, pages)
     myLibrary.push(book)
     showInLiberary(book)
 }
 
-addBookToLibrary("Il nome della rosa", "Umberto Eco", 1980);
-addBookToLibrary("1984", "George Orwell", 1949);
-addBookToLibrary("Orgoglio e pregiudizio", "Jane Austen", 1813);
-addBookToLibrary("Lo Hobbit", "J.R.R. Tolkien", 1937);
+addBookToLibrary("Il nome della rosa", "Umberto Eco", 1980, 503);
+addBookToLibrary("1984", "George Orwell", 1949, 328);
+addBookToLibrary("Orgoglio e pregiudizio", "Jane Austen", 1813, 432);
+addBookToLibrary("Lo Hobbit", "J.R.R. Tolkien", 1937, 310);
 
 // Get the modal
 let modal = document.getElementById("myModal");
@@ -71,7 +81,8 @@ document.getElementById("myForm").addEventListener("submit", function (event) {
     let year = document.getElementById("year")
     let title = document.getElementById("title")
     let author = document.getElementById("author")
-    addBookToLibrary(title.value, author.value, year.value)
+    let pages = document.getElementById("pages")
+    addBookToLibrary(title.value, author.value, year.value, pages.value)
 })
 
 
