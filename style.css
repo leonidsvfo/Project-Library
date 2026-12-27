@@ -1,6 +1,6 @@
 body {
-    font-family: "Roboto", sans-serif;
-    background-color: rgb(255, 255, 255);
+    font-family: "VT323", monospace;
+    background-color: rgb(0, 0, 0);
     min-width: 100vw;
     min-height: 100vh;
     display: flex;
@@ -8,39 +8,55 @@ body {
     justify-content: center;
     align-items: center;
     gap: 20px;
+    
 }
 
 table {
     width: min-content;
-    border: 3px solid rgb(77, 44, 0);
+    border: 3px solid rgb(255, 0, 0);
     border-radius: 10px;
     text-align: center;
+    background-color: rgb(57, 0, 0);
 }
 
-caption {
-    margin: 10px;
-    font-size: 20px;
+caption,
+thead {
+    margin: 1em;
+    font-size: 2em;
+    color: rgb(255, 0, 0);
 }
 
-tbody > tr > td:first-child {
-    background-color: rgb(255, 188, 101);
+tr > button {
+    border: none;
+    font: inherit;
+    background-color: inherit;
+    color: red;
+    width: 50%;
+    min-width: 20px;
+    margin-top: 25px;
+    max-width: 300px;
+    font-size: 2em;
+    aspect-ratio: 1 / 1;
+}
+
+tr > button:hover {
+    background-color: red;
+}
+
+td {
+    border: 1px solid black;
+}
+
+tbody > tr > td{
+    background-color: rgb(232, 75, 75);
     padding: 20px;
-}
-
-tbody > tr > td:nth-child(2) {
-    background-color: rgb(255, 227, 190);
-    padding: 20px;
-}
-
-tbody > tr > td:nth-child(3) {
-    background-color: rgb(255, 239, 218);
-    padding: 10px;
+    font-size: 1.5em;
 }
 
 
 .modal {
     display: none;
-    font-size: 20px;
+    font-size: 2em;
     justify-content: center;
     align-items: center;
     position: fixed;
@@ -58,7 +74,7 @@ tbody > tr > td:nth-child(3) {
     position: absolute;
     left: 85%;
     z-index: 2;
-    font-size: 28px;
+    font-size: 1em;
     font-weight: bold;
 }
 
@@ -66,15 +82,15 @@ tbody > tr > td:nth-child(3) {
     position: absolute;
     text-align: center;
     padding: 50px;
-    border: 2px solid rgb(77, 44, 0);
+    border: 2px solid rgb(255, 0, 0);
     border-radius: 15px;
-    background-color: rgb(234, 194, 129);
+    background-color: rgba(128, 0, 0, 0.9);
     width: min-content;
     display: flex;
     flex-direction: column;
     gap: 9px;
     align-items: center;
-    color: rgb(77, 44, 0);
+    color: white
 }
 
 .close:hover,
@@ -93,18 +109,20 @@ input {
 
 #myBtn {
     border-radius: 10px;
-    border-color: rgb(77, 44, 0);
-    font-size: 18px;
+    border-color: rgb(255, 0, 0);
+    font-size: 2em;
     font-family: inherit;
-    background-color: bisque;
+    color: rgb(255, 0, 0);
+    background-color: rgb(91, 0, 0);
     padding: 5px 15px 5px 15px;
 }
 
 #submit {
     border-radius: 10px;
-    border-color: rgb(77, 44, 0);
+    border-color: rgb(255, 0, 0);
     font: inherit;
-    background-color: bisque;
+    background-color: rgb(99, 0, 0);
+    color: red;
     margin-top: 9px;
     padding: 10px 10px 10px 10px;
     width: min-content;

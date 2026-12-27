@@ -6,14 +6,12 @@ function showInLiberary (book) {
     let bookAuthor = document.createElement("td")
     let bookYear = document.createElement("td")
     let removeBtn = document.createElement("button")
-    removeBtn.textContent = "Remove book"
-    removeBtn.setAttribute("id", book.id)
+    removeBtn.textContent = "X"
     removeBtn.addEventListener("click", function(){
         tr.remove();
         const index = myLibrary.indexOf(book)
         myLibrary.splice(index, 1)
-})
-    tr.setAttribute("name", book.id)
+        })
     bookName.textContent = book.name
     bookAuthor.textContent = book.author
     bookYear.textContent = book.year
