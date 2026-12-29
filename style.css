@@ -1,6 +1,7 @@
 body {
-    font-family: "VT323", monospace;
-    background-color: rgb(0, 0, 0);
+    font-family: "Roboto", sans-serif;
+    background-image: url(./pexels-nickcollins-1293120.jpg);
+    background-size: cover;
     min-width: 100vw;
     min-height: 100vh;
     display: flex;
@@ -13,45 +14,52 @@ body {
 
 table {
     width: max-content;
-    border: 3px solid rgb(255, 0, 0);
+    border: 3px solid rgb(114, 0, 0);
     border-radius: 10px;
     text-align: center;
-    background-color: rgb(57, 0, 0);
+    background-color: rgba(0, 0, 0, 0.3);
 }
 
 caption,
 thead {
     margin: 1em;
     font-size: 2em;
-    color: rgb(255, 0, 0);
+    color: rgba(255, 201, 165, 1);
 }
 
 tr > button {
     border: none;
     font: inherit;
     background-color: inherit;
-    color: red;
+    color: rgba(255, 201, 165, 1);
     width: 50%;
     min-width: max-content;
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
     max-width: 300px;
     font-size: 1.5em;
-    aspect-ratio: 1 / 1;
+
 }
 
 tr > button:hover {
-    border-radius: 10px;
-    background-color: rgb(0, 0, 0);
+    text-shadow: 0 2px 6px rgb(0, 0, 0); 
 }
 
 td {
-    border: 1px solid black;
+    border: 1px solid rgb(111, 15, 15);
 }
 
 tbody > tr > td{
-    background-color: rgb(232, 75, 75);
+    background-color: rgba(0, 0, 0, 0.1);
     padding: 20px;
     font-size: 1.5em;
+    color: rgba(255, 201, 165, 1);
+    font-weight: bold;
+    text-shadow: black;
+    box-shadow: 1px 5px 6px 1px rgba(0,0,0,0.62);
 }
 
 
@@ -83,15 +91,15 @@ tbody > tr > td{
     position: absolute;
     text-align: center;
     padding: 50px;
-    border: 2px solid rgb(255, 0, 0);
+    border: 2px solid rgba(255, 201, 165, 1);
     border-radius: 15px;
-    background-color: rgba(128, 0, 0, 0.9);
+    background-color: rgba(0, 0, 0, 0.849);
     width: min-content;
     display: flex;
     flex-direction: column;
     gap: 9px;
     align-items: center;
-    color: white
+    color: rgba(255, 201, 165, 1)
 }
 
 .close:hover,
@@ -108,22 +116,31 @@ input {
     font-family: inherit;
 }
 
+input:hover {
+    background-color: rgb(202, 174, 131);
+}
+
 #myBtn {
     border-radius: 10px;
-    border-color: rgb(255, 0, 0);
+    border-color: rgba(255, 201, 165, 1);
     font-size: 2em;
     font-family: inherit;
-    color: rgb(255, 0, 0);
-    background-color: rgb(91, 0, 0);
+    color: rgba(255, 201, 165, 1);
+    background-color: rgba(0, 0, 0, 0.318);
     padding: 5px 15px 5px 15px;
+}
+
+
+#myBtn:hover {
+    background-color: rgba(0, 0, 0, 0.455);
 }
 
 #submit {
     border-radius: 10px;
-    border-color: rgb(255, 0, 0);
+    border-color: rgba(255, 201, 165, 1);
     font: inherit;
-    background-color: rgb(99, 0, 0);
-    color: red;
+    background-color: rgba(255, 201, 165, 0.119);
+    color: rgba(255, 201, 165, 1);
     margin-top: 9px;
     padding: 10px 10px 10px 10px;
     width: min-content;
